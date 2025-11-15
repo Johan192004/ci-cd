@@ -79,7 +79,7 @@ jobs:
           
           # Detener y eliminar el contenedor anterior
           echo "🛑 Stopping and removing old container..."
-          docker-compose down || true
+          docker compose down || true
           docker rm -f cicd-demo-app || true
           
           # Limpiar imágenes antiguas
@@ -92,11 +92,11 @@ jobs:
           
           # Construir nueva imagen
           echo "🏗️ Building new Docker image..."
-          docker-compose build --no-cache
+          docker compose build --no-cache
           
           # Iniciar el nuevo contenedor
           echo "🚀 Starting new container..."
-          docker-compose up -d
+          docker compose up -d
           
           # Verificar que el contenedor está corriendo
           echo "✅ Checking container status..."
