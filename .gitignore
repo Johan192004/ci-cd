@@ -31,3 +31,12 @@ build/
 
 ### VS Code ###
 .vscode/
+INVENTARIO.md
+PRESENTACION.md
+PROYECTO.md
+TESTING.md
+.gitignore
+WORKFLOW_EXPLICADO.md
+deploy-local.sh
+test-local.ps1
+SECRETS_SETUP.md
